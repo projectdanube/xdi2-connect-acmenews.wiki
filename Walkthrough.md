@@ -11,26 +11,18 @@ A business requesting authority (RA) requests a cloud number for login purposes 
 
 [![](http://projectdanube.github.io/xdi2-connect-acmenews/shot_acmenews_1.png)](http://projectdanube.github.io/xdi2-connect-acmenews/shot_acmenews_1.png)
 
-[![](http://projectdanube.github.io/xdi2-connect-acmenews/shot_acmenews_1.png)](http://projectdanube.github.io/xdi2-connect-acmenews/shot_acmenews_2.png)
+[![](http://projectdanube.github.io/xdi2-connect-acmenews/shot_acmenews_2.png)](http://projectdanube.github.io/xdi2-connect-acmenews/shot_acmenews_2.png)
 
-[![](http://projectdanube.github.io/xdi2-connect-acmenews/shot_acmenews_1.png)](http://projectdanube.github.io/xdi2-connect-acmenews/shot_acmenews_3.png)
+[![](http://projectdanube.github.io/xdi2-connect-acmenews/shot_acmenews_3.png)](http://projectdanube.github.io/xdi2-connect-acmenews/shot_acmenews_3.png)
 
-[![](http://projectdanube.github.io/xdi2-connect-acmenews/shot_acmenews_1.png)](http://projectdanube.github.io/xdi2-connect-acmenews/shot_acmenews_4.png)
+[![](http://projectdanube.github.io/xdi2-connect-acmenews/shot_acmenews_4.png)](http://projectdanube.github.io/xdi2-connect-acmenews/shot_acmenews_4.png)
 
-[![](http://projectdanube.github.io/xdi2-connect-acmenews/shot_acmenews_1.png)](http://projectdanube.github.io/xdi2-connect-acmenews/shot_acmenews_5.png)
+[![](http://projectdanube.github.io/xdi2-connect-acmenews/shot_acmenews_5.png)](http://projectdanube.github.io/xdi2-connect-acmenews/shot_acmenews_5.png)
 
-[![](http://projectdanube.github.io/xdi2-connect-acmenews/shot_acmenews_1.png)](http://projectdanube.github.io/xdi2-connect-acmenews/shot_acmenews_6.png)
+[![](http://projectdanube.github.io/xdi2-connect-acmenews/shot_acmenews_6.png)](http://projectdanube.github.io/xdi2-connect-acmenews/shot_acmenews_6.png)
 
-[![](http://projectdanube.github.io/xdi2-connect-acmenews/shot_acmenews_1.png)](http://projectdanube.github.io/xdi2-connect-acmenews/shot_acmenews_7.png)
+[![](http://projectdanube.github.io/xdi2-connect-acmenews/shot_acmenews_7.png)](http://projectdanube.github.io/xdi2-connect-acmenews/shot_acmenews_7.png)
 
-[![](http://projectdanube.github.io/xdi2-connect-acmenews/shot_acmenews_1.png)](http://projectdanube.github.io/xdi2-connect-acmenews/shot_acmenews_8.png)
+[![](http://projectdanube.github.io/xdi2-connect-acmenews/shot_acmenews_8.png)](http://projectdanube.github.io/xdi2-connect-acmenews/shot_acmenews_8.png)
 
-[![](http://projectdanube.github.io/xdi2-connect-acmenews/shot_acmenews_1.png)](http://projectdanube.github.io/xdi2-connect-acmenews/shot_acmenews_9.png)
-
-[![](http://projectdanube.github.io/xdi2-connect-acmenews/shot_acmenews_1.png)](http://projectdanube.github.io/xdi2-connect-acmenews/shot_acmenews_10.png)
-
-[![](http://projectdanube.github.io/xdi2-connect-acmenews/shot_acmenews_1.png)](http://projectdanube.github.io/xdi2-connect-acmenews/shot_acmenews_11.png)
-
-[![](http://projectdanube.github.io/xdi2-connect-acmenews/shot_acmenews_1.png)](http://projectdanube.github.io/xdi2-connect-acmenews/shot_acmenews_12.png)
-
-[![](http://projectdanube.github.io/xdi2-connect-acmenews/shot_acmenews_1.png)](http://projectdanube.github.io/xdi2-connect-acmenews/shot_acmenews_13.png)
+[![](http://projectdanube.github.io/xdi2-connect-acmenews/shot_acmenews_9.png)](http://projectdanube.github.io/xdi2-connect-acmenews/shot_acmenews_9.png)
