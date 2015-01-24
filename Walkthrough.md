@@ -50,11 +50,17 @@ The user types their cloud name and clicks the "Continue" button. A cookie can b
 
 [![](http://projectdanube.github.io/xdi2-connect-acmenews/shot_acmenews_3.png)](http://projectdanube.github.io/xdi2-connect-acmenews/shot_acmenews_3.png)
 
-The user clicks the "Continue to your Personal Cloud" button. A cookie can be set to omit this step in subsequent flows.
+The user clicks the "Continue to your Personal Cloud" button.
 
 **Step 4:** After clicking the "Continue to your Personal Cloud" button, the XDI connection request is submitted to the user's XDI Auth Service. Note that in a production environment, steps 3 and 4 can be combined for better user experience.
 
 [![](http://projectdanube.github.io/xdi2-connect-acmenews/shot_acmenews_4.png)](http://projectdanube.github.io/xdi2-connect-acmenews/shot_acmenews_4.png)
+
+At this point, the user is asked to authenticate to their XDI Auth Service, before the XDI connection request can be processed.
+
+The user types their password and clicks the "Continue" button. Additional authentication options may be possible depending on the configuration of the XDI Auth Service. A cookie can be set to omit this step in subsequent flows.
+
+**Step 5:** bla
 
 [![](http://projectdanube.github.io/xdi2-connect-acmenews/shot_acmenews_5.png)](http://projectdanube.github.io/xdi2-connect-acmenews/shot_acmenews_5.png)
 
