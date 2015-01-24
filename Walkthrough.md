@@ -48,11 +48,15 @@ Possible alternatives to the XDI Connect Service may be: 1. Using an XDI-aware b
 
 The user types their cloud name and clicks the "Continue" button. A cookie can be set to omit this step in subsequent flows.
 
+***
+
 **Step 3:** After clicking the "Continue" button, the XDI Connect Service discovers the user's XDI Auth Service. This is the component of the user's XDI Cloud responsible for processing XDI connection requests.
 
 [![](http://projectdanube.github.io/xdi2-connect-acmenews/shot_acmenews_3.png)](http://projectdanube.github.io/xdi2-connect-acmenews/shot_acmenews_3.png)
 
 The user clicks the "Continue to your Personal Cloud" button. Note that in a production environment, steps 2 and 3 can be combined for better user experience.
+
+***
 
 **Step 4:** After clicking the "Continue to your Personal Cloud" button, the XDI connection request is submitted to the user's XDI Auth Service.
 
@@ -62,6 +66,8 @@ At this point, the user is asked to authenticate to their XDI Auth Service, befo
 
 The user types their password and clicks the "Continue" button. Additional authentication options may be possible depending on the configuration of the XDI Auth Service. A cookie can be set to omit this step in subsequent flows.
 
+***
+
 **Step 5:** After clicking the "Continue" button, the XDI Auth Service examines the XDI connection request and retrieves the XDI link contract template it references.
 
 [![](http://projectdanube.github.io/xdi2-connect-acmenews/shot_acmenews_5.png)](http://projectdanube.github.io/xdi2-connect-acmenews/shot_acmenews_5.png)
@@ -69,6 +75,8 @@ The user types their password and clicks the "Continue" button. Additional authe
 The details of the XDI connection request are presented to the user, who is asked to approve or reject it.
 
 Note that this demo does not show certain advanced features of XDI, such as optional permissions or usage policies.
+
+***
 
 **Step 6:** Assuming the user approves, the XDI connection request is sent to their XDI Cloud, where a new XDI link contract is instantiated, based on the XDI link contract template.
 
@@ -83,6 +91,8 @@ The XDI connection result embedded in the "Return to +acmenews Website" button:
 	/$is$ref/([=]!:uuid:91f28153-f600-ae24-91f2-8153f600ae24)
 	[+]!:uuid:0b0a38c7-1120-4194-ad4c-2f52acc0e1a5#login{$do}/#/([=]!:uuid:91f28153-f600-ae24-91f2-8153f600ae24/[+]!:uuid:0b0a38c7-1120-4194-ad4c-2f52acc0e1a5)[+]!:uuid:0b0a38c7-1120-4194-ad4c-2f52acc0e1a5#login$do
 
+***
+
 **Step 7:** After clicking the "Return to +acmenews Website" button, the XDI connection result is submitted to the RA's website.
 
 [![](http://projectdanube.github.io/xdi2-connect-acmenews/shot_acmenews_7.png)](http://projectdanube.github.io/xdi2-connect-acmenews/shot_acmenews_7.png)
@@ -91,9 +101,13 @@ The RA examines and validates the XDI connection result. It contains the user's 
 
 A confirmation page is displayed. This constitutes the end of the XDI Connect flow.
 
+***
+
 **Step 8:** This is an "internal view" of the RA's website. It lists the most recent successful XDI Connect flows, and the users' cloud numbers.
 
 [![](http://projectdanube.github.io/xdi2-connect-acmenews/shot_acmenews_8.png)](http://projectdanube.github.io/xdi2-connect-acmenews/shot_acmenews_8.png)
+
+***
 
 **Step 9:** After completing the XDI Connect flow, the user may log in to their Cloud Manager and view the XDI link contract that has been instantiated.
 
