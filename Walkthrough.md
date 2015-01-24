@@ -115,7 +115,7 @@ The XDI connection result embedded in the "Return to +acmenews Website" button:
 
 [![](http://projectdanube.github.io/xdi2-connect-acmenews/shot_acmenews_7.png)](http://projectdanube.github.io/xdi2-connect-acmenews/shot_acmenews_7.png)
 
-The RA examines and validates the XDI connection result. It contains the user's XDI cloud number, which is used to establish a login session.
+The RA examines and validates the XDI connection result. It contains the address of the new XDI link contract. It also contains the user's XDI cloud number, which the RA can use to establish a login session.
 
 A confirmation page is displayed. This constitutes the end of the XDI Connect flow.
 
