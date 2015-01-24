@@ -36,6 +36,8 @@ The XDI connection request embedded in the "XDI Connect" button:
 	[+]!:uuid:0b0a38c7-1120-4194-ad4c-2f52acc0e1a5[$msg]@1<#return><$uri>&/&/"https://acmenews.projectdanube.org/acmenews-return"
 	[+]!:uuid:0b0a38c7-1120-4194-ad4c-2f52acc0e1a5[$msg]@1<$sig>&/&/"....."
 
+***
+
 **Step 2:** After clicking the "XDI Connect" button, the XDI connection request is submitted to the XDI Connect Service.
 
 [![](http://projectdanube.github.io/xdi2-connect-acmenews/shot_acmenews_2.png)](http://projectdanube.github.io/xdi2-connect-acmenews/shot_acmenews_2.png)
