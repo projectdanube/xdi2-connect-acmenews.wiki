@@ -15,6 +15,21 @@ A business requesting authority (RA) requests a cloud number for login purposes 
 
 **Step 1:** The user (AA) views the RA's website in their browser. The website contains an "XDI Connect" button, which contains an XDI connection request. The purpose of the XDI connection request is to ask the AA to establish a new XDI link contract in their personal cloud.
 
+The XDI connection request:
+
+	([+]!:uuid:0b0a38c7-1120-4194-ad4c-2f52acc0e1a5[$msg]@1$do/$get)/$is$ref/{}
+	[+]!:uuid:0b0a38c7-1120-4194-ad4c-2f52acc0e1a5[$msg]@0/$do/({$to}/[+]!:uuid:ca51aeb9-e09e-4305-89d7-87a944a1e1fa)[+]!:uuid:ca51aeb9-e09e-4305-89d7-87a944a1e1fa#community$do
+	[+]!:uuid:0b0a38c7-1120-4194-ad4c-2f52acc0e1a5[$msg]@0/$is()/({$to})
+	[+]!:uuid:0b0a38c7-1120-4194-ad4c-2f52acc0e1a5[$msg]@0$do/$do{}/[+]!:uuid:0b0a38c7-1120-4194-ad4c-2f52acc0e1a5#login{$do}
+	[+]!:uuid:0b0a38c7-1120-4194-ad4c-2f52acc0e1a5[$msg]@0<$sig>/$is#/$sha$256$rsa$2048
+	[+]!:uuid:0b0a38c7-1120-4194-ad4c-2f52acc0e1a5[$msg]@1/$do/({$to}/[+]!:uuid:0b0a38c7-1120-4194-ad4c-2f52acc0e1a5)[+]!:uuid:0b0a38c7-1120-4194-ad4c-2f52acc0e1a5#login$do
+	[+]!:uuid:0b0a38c7-1120-4194-ad4c-2f52acc0e1a5[$msg]@1/$is()/({$to})
+	[+]!:uuid:0b0a38c7-1120-4194-ad4c-2f52acc0e1a5[$msg]@1<$sig>/$is#/$sha$256$rsa$2048
+	[+]!:uuid:0b0a38c7-1120-4194-ad4c-2f52acc0e1a5[$msg]@0<#return><$uri>&/&/"https://acmenews.projectdanube.org/acmenews-return"
+	[+]!:uuid:0b0a38c7-1120-4194-ad4c-2f52acc0e1a5[$msg]@0<$sig>&/&/"....."
+	[+]!:uuid:0b0a38c7-1120-4194-ad4c-2f52acc0e1a5[$msg]@1<#return><$uri>&/&/"https://acmenews.projectdanube.org/acmenews-return"
+	[+]!:uuid:0b0a38c7-1120-4194-ad4c-2f52acc0e1a5[$msg]@1<$sig>&/&/"....."
+
 [![](http://projectdanube.github.io/xdi2-connect-acmenews/shot_acmenews_1.png)](http://projectdanube.github.io/xdi2-connect-acmenews/shot_acmenews_1.png)
 
 [![](http://projectdanube.github.io/xdi2-connect-acmenews/shot_acmenews_2.png)](http://projectdanube.github.io/xdi2-connect-acmenews/shot_acmenews_2.png)
