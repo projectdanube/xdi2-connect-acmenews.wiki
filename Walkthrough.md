@@ -9,7 +9,7 @@ A business requesting authority (RA) requests a cloud number for login purposes 
 
 ## Sequence Diagram
 
-[![](http://projectdanube.github.io/xdi2-connect-acmenews/websequencediagrams)](http://projectdanube.github.io/xdi2-connect-acmenews/websequencediagrams.png)
+[![](http://projectdanube.github.io/xdi2-connect-acmenews/websequencediagrams.png)](http://projectdanube.github.io/xdi2-connect-acmenews/websequencediagrams.png)
 
 ## Walkthrough
 
