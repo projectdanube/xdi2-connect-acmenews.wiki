@@ -68,11 +68,11 @@ The details of the XDI connection request are presented to the user, who is aske
 
 Note that this demo does not show certain advanced features of XDI, such as optional permissions or usage policies.
 
-**Step 6**: Assuming the user approves, the XDI connection request is sent to their XDI Cloud, where a new XDI link contract is instantiated, based on the XDI link contract template.
+**Step 6:** Assuming the user approves, the XDI connection request is sent to their XDI Cloud, where a new XDI link contract is instantiated, based on the XDI link contract template.
 
 [![](http://projectdanube.github.io/xdi2-connect-acmenews/shot_acmenews_6.png)](http://projectdanube.github.io/xdi2-connect-acmenews/shot_acmenews_6.png)
 
-A confirmation is displayed. The confirmation has a "Return to +acmenews Website" button, which contains an XDI connection result. The purpose of the XDI connection result is to return to the RA the address of the new link contract instance. The user's XDI cloud number is also part of the XDI connection result.
+A confirmation page is displayed. The confirmation page has a "Return to +acmenews Website" button, which contains an XDI connection result. The purpose of the XDI connection result is to return to the RA the address of the new link contract instance. The user's XDI cloud number is also part of the XDI connection result.
 
 The user clicks the "Return to +acmenews Website" button.
 
@@ -81,11 +81,18 @@ The XDI connection result embedded in the "Return to +acmenews Website" button:
 	/$is$ref/([=]!:uuid:91f28153-f600-ae24-91f2-8153f600ae24)
 	[+]!:uuid:0b0a38c7-1120-4194-ad4c-2f52acc0e1a5#login{$do}/#/([=]!:uuid:91f28153-f600-ae24-91f2-8153f600ae24/[+]!:uuid:0b0a38c7-1120-4194-ad4c-2f52acc0e1a5)[+]!:uuid:0b0a38c7-1120-4194-ad4c-2f52acc0e1a5#login$do
 
-
-**Step 7**: The user is back at the RA's website.
+**Step 7:** After clicking the "Return to +acmenews Website" button, the XDI connection result is submitted to the RA's website.
 
 [![](http://projectdanube.github.io/xdi2-connect-acmenews/shot_acmenews_7.png)](http://projectdanube.github.io/xdi2-connect-acmenews/shot_acmenews_7.png)
 
+The RA examines and validates the XDI connection result. It contains the user's XDI cloud number, which is used to establish a login session.
+
+A confirmation page is displayed. This constitutes the end of the XDI Connect flow.
+
+**Step 8:** This is an "internal view" of the RA's website. It lists the most recent successful XDI Connect flows, and the users' cloud numbers.
+
 [![](http://projectdanube.github.io/xdi2-connect-acmenews/shot_acmenews_8.png)](http://projectdanube.github.io/xdi2-connect-acmenews/shot_acmenews_8.png)
+
+**Step 9:** After completing the XDI Connect flow, the user may log in to their Cloud Manager and view the XDI link contract that has been instantiated.
 
 [![](http://projectdanube.github.io/xdi2-connect-acmenews/shot_acmenews_9.png)](http://projectdanube.github.io/xdi2-connect-acmenews/shot_acmenews_9.png)
