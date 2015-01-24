@@ -60,11 +60,29 @@ At this point, the user is asked to authenticate to their XDI Auth Service, befo
 
 The user types their password and clicks the "Continue" button. Additional authentication options may be possible depending on the configuration of the XDI Auth Service. A cookie can be set to omit this step in subsequent flows.
 
-**Step 5:** bla
+**Step 5:** After clicking the "Continue" button, the XDI Auth Service examines the XDI connection request and retrieves the XDI link contract template it references.
 
 [![](http://projectdanube.github.io/xdi2-connect-acmenews/shot_acmenews_5.png)](http://projectdanube.github.io/xdi2-connect-acmenews/shot_acmenews_5.png)
 
+The details of the XDI connection request are presented to the user, who is asked to approve or reject it.
+
+Note that this demo does not show certain advanced features of XDI, such as optional permissions or usage policies.
+
+**Step 6**: Assuming the user approves, the XDI connection request is sent to their XDI Cloud, where a new XDI link contract is instantiated, based on the XDI link contract template.
+
 [![](http://projectdanube.github.io/xdi2-connect-acmenews/shot_acmenews_6.png)](http://projectdanube.github.io/xdi2-connect-acmenews/shot_acmenews_6.png)
+
+A confirmation is displayed. The confirmation has a "Return to +acmenews Website" button, which contains an XDI connection result. The purpose of the XDI connection result is to return to the RA the address of the new link contract instance. The user's XDI cloud number is also part of the XDI connection result.
+
+The user clicks the "Return to +acmenews Website" button.
+
+The XDI connection result embedded in the "Return to +acmenews Website" button:
+
+	/$is$ref/([=]!:uuid:91f28153-f600-ae24-91f2-8153f600ae24)
+	[+]!:uuid:0b0a38c7-1120-4194-ad4c-2f52acc0e1a5#login{$do}/#/([=]!:uuid:91f28153-f600-ae24-91f2-8153f600ae24/[+]!:uuid:0b0a38c7-1120-4194-ad4c-2f52acc0e1a5)[+]!:uuid:0b0a38c7-1120-4194-ad4c-2f52acc0e1a5#login$do
+
+
+**Step 7**: The user is back at the RA's website.
 
 [![](http://projectdanube.github.io/xdi2-connect-acmenews/shot_acmenews_7.png)](http://projectdanube.github.io/xdi2-connect-acmenews/shot_acmenews_7.png)
 
