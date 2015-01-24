@@ -60,7 +60,7 @@ XDI link contract template:
 
 [![](http://projectdanube.github.io/xdi2-connect-acmenews/shot_acmenews_2.png)](http://projectdanube.github.io/xdi2-connect-acmenews/shot_acmenews_2.png)
 
-The sole purpose of this service is to find the user's XDI Auth Service. This step is necessary because XDI cloud names and cloud numbers are abstract identifiers that rely on a Discovery Service.
+The sole purpose of this service is to find the user's XDI Auth Service. This intermediate step is necessary because XDI cloud names and cloud numbers are abstract identifiers that rely on a Discovery Service.
 
 Possible alternatives to the XDI Connect Service may be: 1. Using an XDI-aware browser plugin to intercept the "XDI Connect" button, or 2. Using client-side JavaScript to fulfill the same purpose as the XDI Connect Service.
 
