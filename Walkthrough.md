@@ -17,7 +17,7 @@ A business requesting authority (RA) requests a cloud number for login purposes 
 
 [![](http://projectdanube.github.io/xdi2-connect-acmenews/shot_acmenews_1.png)](http://projectdanube.github.io/xdi2-connect-acmenews/shot_acmenews_1.png)
 
-The website contains an "XDI Connect" button, which contains an XDI connection request. The purpose of the XDI connection request is to ask the AA to establish a new XDI link contract in their personal cloud.
+The website has an "XDI Connect" button, which contains an XDI connection request. The purpose of the XDI connection request is to ask the AA to establish a new XDI link contract in their personal cloud.
 
 The user clicks the "XDI Connect" button.
 
