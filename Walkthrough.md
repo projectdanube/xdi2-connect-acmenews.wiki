@@ -21,7 +21,7 @@ The website has an "XDI Connect" button, which contains an XDI connection reques
 
 The user clicks the "XDI Connect" button.
 
-The XDI connection request:
+The XDI connection request embedded in the "XDI Connect" button:
 
 	([+]!:uuid:0b0a38c7-1120-4194-ad4c-2f52acc0e1a5[$msg]@1$do/$get)/$is$ref/{}
 	[+]!:uuid:0b0a38c7-1120-4194-ad4c-2f52acc0e1a5[$msg]@0/$do/({$to}/[+]!:uuid:ca51aeb9-e09e-4305-89d7-87a944a1e1fa)[+]!:uuid:ca51aeb9-e09e-4305-89d7-87a944a1e1fa#community$do
@@ -36,7 +36,7 @@ The XDI connection request:
 	[+]!:uuid:0b0a38c7-1120-4194-ad4c-2f52acc0e1a5[$msg]@1<#return><$uri>&/&/"https://acmenews.projectdanube.org/acmenews-return"
 	[+]!:uuid:0b0a38c7-1120-4194-ad4c-2f52acc0e1a5[$msg]@1<$sig>&/&/"....."
 
-**Step 2:** After clicking the "XDI Connect" button, the user arrives at the XDI Connect Service.
+**Step 2:** After clicking the "XDI Connect" button, the XDI connection request is submitted to the XDI Connect Service.
 
 [![](http://projectdanube.github.io/xdi2-connect-acmenews/shot_acmenews_2.png)](http://projectdanube.github.io/xdi2-connect-acmenews/shot_acmenews_2.png)
 
@@ -44,11 +44,17 @@ The sole purpose of this service is to find the user's XDI Auth Service and XDI 
 
 Possible alternatives to the XDI Connect Service may be: 1. Using an XDI-aware browser plugin to intercept the "XDI Connect" button, or 2. Using client-side JavaScript to fulfill the same purpose as the XDI Connect Service.
 
-The user types their cloud name. A cookie can be set to omit this step in subsequent flows.
+The user types their cloud name and clicks the "Continue" button. A cookie can be set to omit this step in subsequent flows.
 
 [![](http://projectdanube.github.io/xdi2-connect-acmenews/shot_acmenews_3.png)](http://projectdanube.github.io/xdi2-connect-acmenews/shot_acmenews_3.png)
 
+**Step 3:** After clicking the "Continue" button, the XDI Connect Service discovers the user's XDI Auth Service. This is the component of the user's XDI Cloud responsible for processing XDI connection requests.
+
+The user clicks the "Continue to your Personal Cloud" button. A cookie can be set to omit this step in subsequent flows.
+
 [![](http://projectdanube.github.io/xdi2-connect-acmenews/shot_acmenews_4.png)](http://projectdanube.github.io/xdi2-connect-acmenews/shot_acmenews_4.png)
+
+**Step 4:** After clicking the "Continue to your Personal Cloud" button, the XDI connection request is submitted to the user's XDI Auth Service. Note that in a production environment, steps 3 and 4 can be combined for better user experience.
 
 [![](http://projectdanube.github.io/xdi2-connect-acmenews/shot_acmenews_5.png)](http://projectdanube.github.io/xdi2-connect-acmenews/shot_acmenews_5.png)
 
