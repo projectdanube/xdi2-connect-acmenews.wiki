@@ -40,21 +40,21 @@ The XDI connection request embedded in the "XDI Connect" button:
 
 [![](http://projectdanube.github.io/xdi2-connect-acmenews/shot_acmenews_2.png)](http://projectdanube.github.io/xdi2-connect-acmenews/shot_acmenews_2.png)
 
-The sole purpose of this service is to find the user's XDI Auth Service and XDI Cloud. This is necessary because XDI cloud names and cloud numbers are abstract identifiers that rely on a Discovery Service.
+The sole purpose of this service is to find the user's XDI Auth Service. This step is necessary because XDI cloud names and cloud numbers are abstract identifiers that rely on a Discovery Service.
 
 Possible alternatives to the XDI Connect Service may be: 1. Using an XDI-aware browser plugin to intercept the "XDI Connect" button, or 2. Using client-side JavaScript to fulfill the same purpose as the XDI Connect Service.
 
 The user types their cloud name and clicks the "Continue" button. A cookie can be set to omit this step in subsequent flows.
 
-[![](http://projectdanube.github.io/xdi2-connect-acmenews/shot_acmenews_3.png)](http://projectdanube.github.io/xdi2-connect-acmenews/shot_acmenews_3.png)
-
 **Step 3:** After clicking the "Continue" button, the XDI Connect Service discovers the user's XDI Auth Service. This is the component of the user's XDI Cloud responsible for processing XDI connection requests.
+
+[![](http://projectdanube.github.io/xdi2-connect-acmenews/shot_acmenews_3.png)](http://projectdanube.github.io/xdi2-connect-acmenews/shot_acmenews_3.png)
 
 The user clicks the "Continue to your Personal Cloud" button. A cookie can be set to omit this step in subsequent flows.
 
-[![](http://projectdanube.github.io/xdi2-connect-acmenews/shot_acmenews_4.png)](http://projectdanube.github.io/xdi2-connect-acmenews/shot_acmenews_4.png)
-
 **Step 4:** After clicking the "Continue to your Personal Cloud" button, the XDI connection request is submitted to the user's XDI Auth Service. Note that in a production environment, steps 3 and 4 can be combined for better user experience.
+
+[![](http://projectdanube.github.io/xdi2-connect-acmenews/shot_acmenews_4.png)](http://projectdanube.github.io/xdi2-connect-acmenews/shot_acmenews_4.png)
 
 [![](http://projectdanube.github.io/xdi2-connect-acmenews/shot_acmenews_5.png)](http://projectdanube.github.io/xdi2-connect-acmenews/shot_acmenews_5.png)
 
