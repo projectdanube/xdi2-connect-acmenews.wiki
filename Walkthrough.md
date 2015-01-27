@@ -40,7 +40,7 @@ Address of the XDI link contract template:
 
 	[+]!:uuid:0b0a38c7-1120-4194-ad4c-2f52acc0e1a5#login{$do}
 
-Address of the XDI community link contract:
+Address of the AA's XDI community link contract:
 
 	({$to}/[+]!:uuid:ca51aeb9-e09e-4305-89d7-87a944a1e1fa)[+]!:uuid:ca51aeb9-e09e-4305-89d7-87a944a1e1fa#community$do
 
