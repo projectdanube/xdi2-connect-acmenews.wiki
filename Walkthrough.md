@@ -96,7 +96,7 @@ Note that this demo does not show certain advanced features of XDI, such as opti
 
 [![](http://projectdanube.github.io/xdi2-connect-acmenews/shot_acmenews_6.png)](http://projectdanube.github.io/xdi2-connect-acmenews/shot_acmenews_6.png)
 
-A confirmation page is displayed. The confirmation page has a "Return to +acmenews Website" button, which contains an XDI connection result. The purpose of the XDI connection result is to return to the RA the address of the new link contract instance. The user's XDI cloud number is also part of the XDI connection result.
+A confirmation page is displayed. The confirmation page has a "Return to +acmenews Website" button, which contains an XDI connection result. The purpose of the XDI connection result is to return to the RA's website the address of the new link contract instance. The user's XDI cloud number is also part of the XDI connection result.
 
 The user clicks the "Return to +acmenews Website" button.
 
