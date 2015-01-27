@@ -7,10 +7,6 @@ A business requesting authority (RA) requests a cloud number for login purposes 
 	RA: +acmenews / [+]!:uuid:0b0a38c7-1120-4194-ad4c-2f52acc0e1a5
 	AA: =markus / [=]!:uuid:91f28153-f600-ae24-91f2-8153f600ae24
 
-## Sequence Diagram
-
-[![](http://projectdanube.github.io/xdi2-connect-acmenews/websequencediagrams.png)](http://projectdanube.github.io/xdi2-connect-acmenews/websequencediagrams.png)
-
 ## Walkthrough
 
 **Step 1:** The user (AA) views the RA's website in their browser.
@@ -130,3 +126,9 @@ A confirmation page is displayed. This constitutes the end of the XDI Connect fl
 **Step 9:** After completing the XDI Connect flow, the user may log in to their Cloud Manager and view the XDI link contract that has been instantiated.
 
 [![](http://projectdanube.github.io/xdi2-connect-acmenews/shot_acmenews_9.png)](http://projectdanube.github.io/xdi2-connect-acmenews/shot_acmenews_9.png)
+
+## Sequence Diagram
+
+[![](http://projectdanube.github.io/xdi2-connect-acmenews/websequencediagrams.png)](http://projectdanube.github.io/xdi2-connect-acmenews/websequencediagrams.png)
+
+Source: [websequencediagrams.txt](https://raw.github.com/projectdanube/xdi2-connect-acmenews/master/resources/websequencediagrams.txt)
