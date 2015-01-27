@@ -11,9 +11,7 @@ A business requesting authority (RA) requests a cloud number for login purposes 
 
 **Step 1:** The user (AA) views the RA's website in their browser.
 
-![websequencediagrams.png](https://raw.github.com/projectdanube/xdi2-connect-acmenews/master/resources/websequencediagrams.png)
-
-Source: [websequencediagrams.txt](https://raw.github.com/projectdanube/xdi2-connect-acmenews/master/resources/websequencediagrams.txt)
+[![](http://projectdanube.github.io/xdi2-connect-acmenews/shot_acmenews_1.png)](http://projectdanube.github.io/xdi2-connect-acmenews/shot_acmenews_1.png)
 
 The website has an "XDI Connect" button, which contains an XDI connection request. The purpose of the XDI connection request is to ask the AA to establish a new XDI link contract in their XDI Cloud. The XDI connection request also asks for the AA's XDI cloud number.
 
@@ -131,6 +129,6 @@ A confirmation page is displayed. This constitutes the end of the XDI Connect fl
 
 ## Sequence Diagram
 
-[![](http://projectdanube.github.io/xdi2-connect-acmenews/websequencediagrams.png)](http://projectdanube.github.io/xdi2-connect-acmenews/websequencediagrams.png)
+![websequencediagrams.png](https://raw.github.com/projectdanube/xdi2-connect-acmenews/master/resources/websequencediagrams.png)
 
 Source: [websequencediagrams.txt](https://raw.github.com/projectdanube/xdi2-connect-acmenews/master/resources/websequencediagrams.txt)
