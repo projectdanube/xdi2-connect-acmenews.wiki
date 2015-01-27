@@ -129,6 +129,6 @@ A confirmation page is displayed. This constitutes the end of the XDI Connect fl
 
 ## Sequence Diagram
 
-![websequencediagrams.png](https://raw.github.com/projectdanube/xdi2-connect-acmenews/master/resources/websequencediagrams.png)
+[![websequencediagrams.png](https://raw.github.com/projectdanube/xdi2-connect-acmenews/master/resources/websequencediagrams.png)](https://raw.github.com/projectdanube/xdi2-connect-acmenews/master/resources/websequencediagrams.png)
 
 Source: [websequencediagrams.txt](https://raw.github.com/projectdanube/xdi2-connect-acmenews/master/resources/websequencediagrams.txt)
